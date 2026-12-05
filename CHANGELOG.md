@@ -50,12 +50,12 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260801-001 - Generated README gem dashboard links now
   use ClickGems instead of BestGems.
 
-- [kc] kettle-jem/template: updated 87 project files since the last release:
+- [kc] kettle-jem/template: updated 88 project files since the last release:
   - code and tests (5)
   - configuration (2)
   - dependencies (35)
   - documentation (3)
-  - other (10)
+  - other (11)
   - workflows (32)
 
 - kettle-jem-template-20261203-002 - Updated `CODE_OF_CONDUCT.md` and README
@@ -72,6 +72,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
   convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ### Deprecated
 
@@ -122,6 +125,8 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20260728-004 - Generated dep-heads workflows now use the
   setup-ruby Bundler install path for direct appraisal Gemfiles, avoiding rv
   lockfile parser failures on Git and path dependencies.
+
+- kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
 
 ### Security
 

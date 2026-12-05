@@ -1,23 +1,4 @@
 {
-  "- 100% documented\n### Added": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        129,
-        146,
-        167
-      ]
-    }
-  ],
-  "- BRANCH COVERAGE:  92.31% -- 24/26 branches in 7 files\n- 100% documented": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        158,
-        166
-      ]
-    }
-  ],
   "// Use 'forwardPorts' to make a list of ports inside the container available locally.\n// \"forwardPorts\": [],": [
     {
       "file": ".devcontainer/devcontainer.json",

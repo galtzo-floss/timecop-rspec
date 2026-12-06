@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.4] - 2026-12-06
+
+- TAG: [v1.0.4][1.0.4t]
+- COVERAGE: 100.00% -- 132/132 lines in 7 files
+- BRANCH COVERAGE: 100.00% -- 26/26 branches in 7 files
+- 100.00% documented
+
+### Added
+
 - kettle-jem-template-20260720-005 - README Support & Community links now
   include RubyForum.
 - kettle-jem-template-20260726-001 - Projects now include YARD lint
@@ -76,8 +95,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -128,60 +145,80 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
 
-### Security
-
 ## [1.0.3] - 2025-08-20
+
 - TAG: [v1.0.3][1.0.3t]
 - COVERAGE: 100.00% -- 132/132 lines in 7 files
 - BRANCH COVERAGE: 100.00% -- 26/26 branches in 7 files
 - 100% documented
+
 ### Added
+
 - Tests: cover both branches of ExampleDecorator's global_timecop_method and global_timecop_time to ensure behavior when global time is configured vs. disabled, and when skipped via metadata.
 - more documentation on how to support the project
 - (dev) enforce gitmoji commit messages (first char is Gitmoji)
 - (dev) support for appending a custom footer to commits via
     - .git-hooks/prepare-commit-msg
     - bin/prepare-commit-msg
+
 ### Changed
+
 - (dev) Upgraded to Galtzo FLOSS Rakefile v1.0.11
+
 ### Fixed
+
 - gemspec attributes (remove duplicates)
 
 ## [1.0.2] - 2025-08-18
+
 - TAG: [v1.0.2][1.0.2t]
 - COVERAGE: 100.00% -- 132/132 lines in 7 files
 - BRANCH COVERAGE: 92.31% -- 24/26 branches in 7 files
 - 100% documented
+
 ### Added
+
 - improved CI
+
 ### Changed
+
 - upgraded to Galtzo FLOSS Rakefile v1.0.9
+
 ### Fixed
+
 - documentation, changelog
 - fix ancient bin/console script
 
 ## [1.0.1] - 2025-08-17
+
 - TAG: [v1.0.1][1.0.1t]
 - COVERAGE: 100.00% -- 132/132 lines in 7 files
 - BRANCH COVERAGE:  92.31% -- 24/26 branches in 7 files
 - 100% documented
+
 ### Removed
+
 - refactored to remove dependency on activesupport
 
 ## [1.0.0] - 2025-08-17
+
 - TAG: [v1.0.0][1.0.0t]
 - COVERAGE: 100.00% -- 131/131 lines in 7 files
 - BRANCH COVERAGE:  92.31% -- 24/26 branches in 7 files
 - 100% documented
+
 ### Added
+
 - Initial release to rubygems (8 years late!)
 
-[Unreleased]: https://gitlab.com/galtzo-floss/timecop-rspec/-/compare/v1.0.3...main
+[Unreleased]: https://github.com/galtzo-floss/timecop-rspec/compare/v1.0.4...HEAD
+[1.0.4]: https://github.com/galtzo-floss/timecop-rspec/compare/v1.0.3...v1.0.4
+[1.0.4t]: https://github.com/galtzo-floss/timecop-rspec/releases/tag/v1.0.4
 [1.0.3]: https://gitlab.com/galtzo-floss/timecop-rspec/-/compare/v1.0.2...v1.0.3
-[1.0.3t]: https://gitlab.com/galtzo-floss/timecop-rspec/-/tags/v1.0.3
+[1.0.3t]: https://github.com/galtzo-floss/timecop-rspec/releases/tag/v1.0.3
 [1.0.2]: https://gitlab.com/galtzo-floss/timecop-rspec/-/compare/v1.0.1...v1.0.2
-[1.0.2t]: https://gitlab.com/galtzo-floss/timecop-rspec/-/tags/v1.0.2
+[1.0.2t]: https://github.com/galtzo-floss/timecop-rspec/releases/tag/v1.0.2
 [1.0.1]: https://gitlab.com/galtzo-floss/timecop-rspec/-/compare/v1.0.0...v1.0.1
-[1.0.1t]: https://gitlab.com/galtzo-floss/timecop-rspec/-/tags/v1.0.1
-[1.0.0]: https://gitlab.com/galtzo-floss/timecop-rspec/-/compare/13c672f32c466824277d04c932e3244deb6451ea...v1.0.0
-[1.0.0t]: https://gitlab.com/galtzo-floss/timecop-rspec/-/tags/v1.0.0
+[1.0.1t]: https://github.com/galtzo-floss/timecop-rspec/releases/tag/v1.0.1
+[1.0.0]: https://github.com/galtzo-floss/timecop-rspec/compare/13c672f32c466824277d04c932e3244deb6451ea...v1.0.0
+[1.0.0t]: https://github.com/galtzo-floss/timecop-rspec/releases/tag/v1.0.0

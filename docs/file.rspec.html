@@ -10,9 +10,9 @@
   
 </title>
 
-  <link rel="stylesheet" href="css/style.css" type="text/css" />
+  <link rel="stylesheet" href="css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="css/common.css" type="text/css" />
+  <link rel="stylesheet" href="css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "rspec";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="file_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -60,6 +62,7 @@
       <div id="content"><div id='filecontents'><p>class Timecop<br>
   module Rspec<br>
     module Version<br>
+      VERSION: String<br>
     end</p>
 
 <pre class="code ruby"><code class="ruby">class TimeMachine
@@ -94,7 +97,8 @@ end
 
 def self.time_machine: (*untyped) -&gt; (SequentialTimeMachine | TimeMachine)
 def self.global_time_configured?: () -&gt; bool
-def self.global_time: () -&gt; ::Time   end end
+def self.global_time: () -&gt; ::Time
+VERSION: String   end end
 </code></pre>
 </div></div>
 

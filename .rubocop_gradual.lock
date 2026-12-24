@@ -1,7 +1,7 @@
 {
-  "Rakefile:1963589397": [
-    [697, 24, 13, "Lint/LtsRuby/UnavailableMethod: Process#clock_gettime is unavailable before Ruby 2.1.", 2005665137],
-    [703, 25, 13, "Lint/LtsRuby/UnavailableMethod: Process#clock_gettime is unavailable before Ruby 2.1.", 2005665137]
+  "Rakefile:2637203192": [
+    [711, 24, 13, "Lint/LtsRuby/UnavailableMethod: Process#clock_gettime is unavailable before Ruby 2.1.", 2005665137],
+    [717, 25, 13, "Lint/LtsRuby/UnavailableMethod: Process#clock_gettime is unavailable before Ruby 2.1.", 2005665137]
   ],
   "bin/prepare-commit-msg:881294558": [
     [36, 20, 2, "Lint/Syntax: unexpected token tLSHFT\n(Using Ruby 2.0 parser; configure using `TargetRubyVersion` parameter, under `AllCops`)", 5859461],
